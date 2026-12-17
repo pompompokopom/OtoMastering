@@ -13,7 +13,7 @@
 
 | Software / ソフト名 | Edition / 用途 | Download / ダウンロード | Product Page / 公式・販売ページ |
 | :--- | :--- | :--- | :--- |
-| **OtoMastering (Trial)** | Audio Mastering Trial (30秒制限・基本プリセット2種) | [OtoMastering_Trial_Setup_v1.0.0.zip](https://github.com/pompompokopom/OtoMastering/releases/download/1.0.0/OtoMastering_Trial_Setup_v1.0.0.zip) | BOOTH 準備中 / [Official Site](https://otomastering.pages.dev/) |
+| **OtoMastering (Trial)** | Audio Mastering Trial (30秒制限・基本プリセット4種) | [OtoMastering_Trial_Setup_v2.2.0.zip](https://github.com/pompompokopom/OtoMastering/releases/download/2.2.0/OtoMastering_Trial_Setup_v2.2.0.zip) | [BOOTH/ぽむ工房](https://pomkobo.booth.pm/items/9201924) / [Official Site](https://otomastering.pages.dev/) |
 
 ---
 
@@ -39,17 +39,17 @@ Because initial indie releases do not carry a paid EV code-signing certificate, 
 
 ## Checksum Verification / ファイル改ざん・破損チェック (SHA-256)
 
-Download the `.zip` archive from **[Releases](../../releases)** and verify the SHA-256 hash in PowerShell before extracting:
+Download the `.zip` archive from **[Releases](../../releases)** and verify the SHA-256 hash in PowerShell before extracting: 
 
 配布 ZIP の整合性を確認する場合は、PowerShell で以下のコマンドを実行し、リリースページのハッシュ値と一致することを確認してください。
 
 ```powershell
-Get-FileHash .\OtoMastering_Trial_Setup_v1.0.0.zip -Algorithm SHA256
+Get-FileHash .\OtoMastering_Trial_Setup_v2.2.0.zip -Algorithm SHA256
 ```
 
 | File / ファイル名 | Edition / エディション | 備考 |
 | :--- | :--- | :--- |
-| `OtoMastering_Trial_Setup_v1.0.0.zip` | Trial Edition (無料体験版) | 展開後 `OtoMastering_Trial_Setup_v1.0.0.exe` を実行 |
+| `OtoMastering_Trial_Setup_v2.2.0.zip` | Trial Edition (無料体験版) | 展開後 `OtoMastering_Trial_Setup_v2.2.0.exe` を実行 |
 
 ---
 
